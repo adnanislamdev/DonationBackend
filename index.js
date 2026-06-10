@@ -19,5 +19,8 @@ app.post('/create-payment-intent', async (req, res) => {
   
     res.send({ clientSecret: paymentIntent.client_secret })
   })
-  
+  app.get('/', (req, res) => {
+    res.send('Backend is running')
+  })
   app.listen(process.env.PORT || 3000, () => console.log('Server running'))
+  
