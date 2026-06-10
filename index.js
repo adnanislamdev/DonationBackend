@@ -20,4 +20,4 @@ app.post('/create-payment-intent', async (req, res) => {
     res.send({ clientSecret: paymentIntent.client_secret })
   })
   
-  app.listen(3000, () => console.log('Server running on port 3000'))
+  app.listen(process.env.PORT || 3000, () => console.log('Server running'))
